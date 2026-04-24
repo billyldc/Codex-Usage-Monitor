@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bundleid</key>
+	<string>com.ldc123.codex-usage-monitor</string>
+	<key>connections</key>
+	<dict>
+		<key>221B3D78-9FC3-467C-A017-E2F2884B758D</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>90B60302-AD48-4D4A-A8C9-CCACA8838CC1</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+	</dict>
+	<key>createdby</key>
+	<string>ldc123</string>
+	<key>description</key>
+	<string>Check Codex / ChatGPT plan usage / 查看 Codex / ChatGPT 套餐用量</string>
+	<key>disabled</key>
+	<false/>
+	<key>name</key>
+	<string>Codex Usage Monitor</string>
+	<key>objects</key>
+	<array>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>browser</key>
+				<string></string>
+				<key>skipqueryencode</key>
+				<false/>
+				<key>skipvarencode</key>
+				<false/>
+				<key>spaces</key>
+				<string></string>
+				<key>url</key>
+				<string>{query}</string>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.openurl</string>
+			<key>uid</key>
+			<string>90B60302-AD48-4D4A-A8C9-CCACA8838CC1</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<false/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>0</integer>
+				<key>argumenttreatemptyqueryasnil</key>
+				<false/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>keyword</key>
+				<string>codex</string>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<false/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>1</integer>
+				<key>runningsubtext</key>
+				<string>Fetching Codex usage... / 正在查询 Codex 用量...</string>
+				<key>script</key>
+				<string>/usr/bin/python3 usage.py "{query}"</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>subtext</key>
+				<string>View current Codex / ChatGPT plan usage / 查看 Codex / ChatGPT 套餐用量</string>
+				<key>title</key>
+				<string>Codex Usage</string>
+				<key>type</key>
+				<integer>0</integer>
+				<key>withspace</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>221B3D78-9FC3-467C-A017-E2F2884B758D</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+	</array>
+	<key>readme</key>
+	<string>## Codex Usage Monitor
+
+Type `codex` in Alfred to check your Codex / ChatGPT plan usage.
+输入 `codex` 快速查看你的 Codex / ChatGPT 套餐用量。
+
+### Features / 功能
+- 🟢🟡🔴 5-hour rolling usage / 5 小时滚动用量
+- 📊 7-day weekly usage / 7 天周用量
+- 📦 Plan + credit balance / 套餐与余额
+- 🌐 OpenAI service status / OpenAI 服务状态
+
+### Auth
+The workflow calls the local `codex app-server` over JSON-RPC, so it uses the
+same login as the Codex CLI. **Just run `codex login` once with your ChatGPT
+account** — no API key, cookie or session token is needed.
+本 workflow 通过 JSON-RPC 调用本地 `codex app-server`，复用 Codex CLI 自己的
+登录态：**只需 `codex login` 登录一次 ChatGPT 账号**即可，无需 API Key / Cookie。
+
+### Usage / 使用
+- Type `codex` → see usage / 输入 `codex` 查看用量
+- Enter on any usage row → open ChatGPT settings / 回车打开 ChatGPT 设置
+- Enter on status row → open status.openai.com / 回车打开 OpenAI 状态页
+
+### Requirements / 依赖
+- macOS + Alfred 5 (Powerpack)
+- `codex` CLI on PATH (https://github.com/openai/codex)
+- Python 3 (built-in on macOS)</string>
+	<key>uidata</key>
+	<dict>
+		<key>221B3D78-9FC3-467C-A017-E2F2884B758D</key>
+		<dict>
+			<key>xpos</key>
+			<real>100</real>
+			<key>ypos</key>
+			<real>100</real>
+		</dict>
+		<key>90B60302-AD48-4D4A-A8C9-CCACA8838CC1</key>
+		<dict>
+			<key>xpos</key>
+			<real>380</real>
+			<key>ypos</key>
+			<real>100</real>
+		</dict>
+	</dict>
+	<key>userconfigurationconfig</key>
+	<array>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string>zh</string>
+				<key>pairs</key>
+				<array>
+					<array>
+						<string>中文</string>
+						<string>zh</string>
+					</array>
+					<array>
+						<string>English</string>
+						<string>en</string>
+					</array>
+				</array>
+			</dict>
+			<key>description</key>
+			<string>Language / 语言</string>
+			<key>label</key>
+			<string>Language / 语言</string>
+			<key>type</key>
+			<string>popupbutton</string>
+			<key>variable</key>
+			<string>CODEX_USAGE_LANG</string>
+		</dict>
+	</array>
+	<key>version</key>
+	<string>1.0.0</string>
+	<key>webaddress</key>
+	<string>https://github.com/openai/codex</string>
+</dict>
+</plist>
